@@ -9,3 +9,7 @@ http://www.negociotecnologico.com/
 1. Getión para la propiedad intelectual para la innovación agroalimentaria
 País: Chile
 http://pipra.fia.cl/
+
+
+Javier González Sabater
+http://www.gonzalezsabater.com/libros/
