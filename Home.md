@@ -13,6 +13,7 @@ http://pipra.fia.cl/
 1. Adiction Technology Transfer Center Network
 http://www.nattc.org/home/
 
+## Autores estacados
 
 Javier González Sabater
 http://www.gonzalezsabater.com/libros/
@@ -20,6 +21,8 @@ http://www.gonzalezsabater.com/libros/
 Melba Kurman. I 
 http://melbakurman.com/
 
+
+## Información pública de organismos de gobierno de diferentes países.
 
 Federal Aviation Administration- Technology Transfer Program
 https://www.faa.gov/about/office_org/headquarters_offices/ang/offices/tc/initiatives/ttp/
